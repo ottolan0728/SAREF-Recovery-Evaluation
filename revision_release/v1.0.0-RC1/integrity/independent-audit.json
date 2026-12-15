@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "branches_independently_recomputed": 117,
+  "episodes": 39,
+  "checks": [
+    "C1/C2 labels",
+    "freeze ZIP and current source hashes",
+    "official source unchanged",
+    "snapshot semantic hashes",
+    "identical branch prefixes",
+    "duplicate injection determinism",
+    "raw write attribution",
+    "propagation radius/count/amplification",
+    "cost formula",
+    "strict success and scratch validity",
+    "containment steps"
+  ],
+  "limits": [
+    "wall-clock containment is observed, not independently re-timed",
+    "container restore/isolation assertions were enforced during execution; offline audit checks saved hashes"
+  ]
+}
